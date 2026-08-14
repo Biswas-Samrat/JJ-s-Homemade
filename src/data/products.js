@@ -1,0 +1,55 @@
+export const categories = [
+  {
+    id: "cakes",
+    title: "Cakes",
+    items: [
+      "Victoria",
+      "Carrot",
+      "Coffee & Walnut",
+      "Lemon Drizzle",
+      "Red Velvet",
+      "Caramel",
+      "Raspberry",
+      "Chocolate Fudge Cake",
+      "Jam & Coconut",
+      "Number Cake",
+    ],
+  },
+  {
+    id: "traybakes",
+    title: "Traybakes",
+    items: [
+      "Tiffin",
+      "Rocky Road",
+      "Brownie",
+      "Millionaires Shortbread",
+      "Bakewell",
+      "Old School",
+    ],
+  },
+  {
+    id: "mini",
+    title: "Mini Loaves",
+    items: [
+      "Victoria",
+      "Carrot",
+      "Coffee & Walnut",
+      "Lemon Drizzle",
+      "Red Velvet",
+      "Caramel",
+      "Raspberry",
+    ],
+  },
+  {
+    id: "savoury",
+    title: "Savoury Favourites",
+    items: [
+      "Scotch Eggs",
+      "Scotch Egg Sausage Rolls",
+      "Small Sausage Rolls",
+      "Large Sausage Rolls",
+      "Cornish Pasty",
+      "Steak & Ale Pie",
+    ],
+  },
+];
